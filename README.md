@@ -17,4 +17,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0052-n-queens-ii](https://github.com/arjabjain/Leetcode/tree/master/0052-n-queens-ii) |
+## Array
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/arjabjain/Leetcode/tree/master/0561-array-partition) |
+## Greedy
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/arjabjain/Leetcode/tree/master/0561-array-partition) |
+## Sorting
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/arjabjain/Leetcode/tree/master/0561-array-partition) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/arjabjain/Leetcode/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
