@@ -20,10 +20,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/arjabjain/Leetcode/tree/master/0055-jump-game) |
 | [0561-array-partition](https://github.com/arjabjain/Leetcode/tree/master/0561-array-partition) |
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/arjabjain/Leetcode/tree/master/0055-jump-game) |
 | [0561-array-partition](https://github.com/arjabjain/Leetcode/tree/master/0561-array-partition) |
 ## Sorting
 |  |
@@ -33,4 +35,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/arjabjain/Leetcode/tree/master/0561-array-partition) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0055-jump-game](https://github.com/arjabjain/Leetcode/tree/master/0055-jump-game) |
 <!---LeetCode Topics End-->
