@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/arjabjain/Leetcode/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/arjabjain/Leetcode/tree/master/0056-merge-intervals) |
 | [0561-array-partition](https://github.com/arjabjain/Leetcode/tree/master/0561-array-partition) |
 ## Greedy
 |  |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/arjabjain/Leetcode/tree/master/0056-merge-intervals) |
 | [0561-array-partition](https://github.com/arjabjain/Leetcode/tree/master/0561-array-partition) |
 ## Counting Sort
 |  |
@@ -39,4 +41,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/arjabjain/Leetcode/tree/master/0055-jump-game) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/arjabjain/Leetcode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
