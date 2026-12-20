@@ -6,6 +6,7 @@ class Solution {
 
         while (i >= 0) {
 
+            // Skip spaces
             while (i >= 0 && s.charAt(i) == ' ') {
                 i--;
             }
@@ -16,19 +17,17 @@ class Solution {
 
             int j = i;
 
+            // Find beginning of word
             while (j >= 0 && s.charAt(j) != ' ') {
                 j--;
             }
 
+            // Add space only between words
+            if (ans.length() > 0) {
+                ans.append(' ');
+            }
+
             ans.append(s.substring(j + 1, i + 1));
-
-            while (j >= 0 && s.charAt(j) == ' ') {
-                j--;
-            }
-
-            if (j >= 0) {
-                ans.append(" ");
-            }
 
             i = j;
         }
